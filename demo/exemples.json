@@ -1,0 +1,66 @@
+{
+ "modele": "unet",
+ "format": "onnx_int8",
+ "exemples": [
+  {
+   "fichier": "exemple_00.jpg",
+   "source": "0768_55d35794f4955cd1_2018-05-19--17-26-23_3_253.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_01.jpg",
+   "source": "1689_0c5c849415c7dba2_2018-07-31--17-00-57_45_821.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_02.jpg",
+   "source": "1752_6ebb7e74ad25b4be_2018-09-30--20-09-41_7_1134.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_03.jpg",
+   "source": "2277_033036500e8ede52_2018-07-01--13-52-33_66_950.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_04.jpg",
+   "source": "5563_55d35794f4955cd1_2019-04-27--17-56-02_32_501.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_05.jpg",
+   "source": "7833_4ea7f6e00a335885_2019-02-27--23-25-04_13_281.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_06.jpg",
+   "source": "7898_187e19c47657a5cf_2019-06-22--19-22-35_19_855.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_07.jpg",
+   "source": "8548_8118b34cac53e339_2019-04-10--20-45-44_37_489.png",
+   "luminosite": "jour"
+  },
+  {
+   "fichier": "exemple_08.jpg",
+   "source": "2192_55d35794f4955cd1_2018-08-06--20-50-37_40_258.png",
+   "luminosite": "crepuscule"
+  },
+  {
+   "fichier": "exemple_09.jpg",
+   "source": "8317_3f85a63eb5727bf6_2019-06-24--19-25-30_32_271.png",
+   "luminosite": "crepuscule"
+  },
+  {
+   "fichier": "exemple_10.jpg",
+   "source": "0157_55d35794f4955cd1_2018-07-03--22-37-52_16_436.png",
+   "luminosite": "nuit"
+  },
+  {
+   "fichier": "exemple_11.jpg",
+   "source": "0771_1f4052047e8f90e0_2018-07-12--04-17-44_1_791.png",
+   "luminosite": "nuit"
+  }
+ ]
+}

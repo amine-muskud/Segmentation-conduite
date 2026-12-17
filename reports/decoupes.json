@@ -1,0 +1,49 @@
+{
+ "vehicules": {
+  "entrainement": {
+   "images": 7081,
+   "vehicules": 625
+  },
+  "validation": {
+   "images": 997,
+   "vehicules": 85
+  },
+  "test_inconnus": {
+   "images": 1030,
+   "vehicules": 69
+  },
+  "test_connus": {
+   "images": 780,
+   "vehicules": 271
+  }
+ },
+ "officiel": {
+  "entrainement": {
+   "images": 8020,
+   "vehicules": 753
+  },
+  "validation": {
+   "images": 891,
+   "vehicules": 356
+  },
+  "test": {
+   "images": 977,
+   "vehicules": 350
+  }
+ },
+ "fuite_officiel": {
+  "images_test": 977,
+  "part_vehicule_vu": 0.9866939611054247,
+  "part_trajet_vu": 0.13817809621289662
+ },
+ "fuite_vehicules_connus": {
+  "images_test": 780,
+  "part_vehicule_vu": 1.0,
+  "part_trajet_vu": 0.15384615384615385
+ },
+ "fuite_vehicules_inconnus": {
+  "images_test": 1030,
+  "part_vehicule_vu": 0.0,
+  "part_trajet_vu": 0.0
+ }
+}

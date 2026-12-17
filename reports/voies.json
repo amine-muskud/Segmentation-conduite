@@ -1,0 +1,73 @@
+{
+ "images_test": 1030,
+ "images_avec_voie": 414,
+ "prior": {
+  "images_avec_voie": 414,
+  "taux_detection": 0.0,
+  "gauche_mediane": null,
+  "gauche_moyenne": null,
+  "gauche_n": 0,
+  "droite_mediane": null,
+  "droite_moyenne": null,
+  "droite_n": 0,
+  "decalage_mediane": null,
+  "decalage_moyenne": null,
+  "decalage_n": 0,
+  "part_erreur_max_sous_20px": null,
+  "ic95_mediane_bord": null
+ },
+ "lraspp": {
+  "images_avec_voie": 414,
+  "taux_detection": 0.5676328502415459,
+  "gauche_mediane": 7.081501621271046,
+  "gauche_moyenne": 11.690567084331198,
+  "gauche_n": 302,
+  "droite_mediane": 5.335101451115006,
+  "droite_moyenne": 11.182103528515896,
+  "droite_n": 300,
+  "decalage_mediane": 0.005859172561261422,
+  "decalage_moyenne": 0.009575805394138947,
+  "decalage_n": 235,
+  "part_erreur_max_sous_20px": 0.7276595744680852,
+  "ic95_mediane_bord": [
+   5.799237675032112,
+   6.808539308705999
+  ]
+ },
+ "unet": {
+  "images_avec_voie": 414,
+  "taux_detection": 0.7753623188405797,
+  "gauche_mediane": 5.274109057025913,
+  "gauche_moyenne": 11.908487941229366,
+  "gauche_n": 365,
+  "droite_mediane": 1.3787855323429254,
+  "droite_moyenne": 10.320210541325658,
+  "droite_n": 353,
+  "decalage_mediane": 0.0038064700504617105,
+  "decalage_moyenne": 0.011670590337944958,
+  "decalage_n": 321,
+  "part_erreur_max_sous_20px": 0.8130841121495327,
+  "ic95_mediane_bord": [
+   3.977953249381533,
+   4.553932455329152
+  ]
+ },
+ "deeplabv3plus": {
+  "images_avec_voie": 414,
+  "taux_detection": 0.748792270531401,
+  "gauche_mediane": 5.039462481663395,
+  "gauche_moyenne": 10.857797085052136,
+  "gauche_n": 351,
+  "droite_mediane": 1.7389889546470614,
+  "droite_moyenne": 9.99509531791182,
+  "droite_n": 352,
+  "decalage_mediane": 0.0038107908445040297,
+  "decalage_moyenne": 0.013631372896305076,
+  "decalage_n": 310,
+  "part_erreur_max_sous_20px": 0.8451612903225807,
+  "ic95_mediane_bord": [
+   3.494352672352915,
+   4.199056824695236
+  ]
+ }
+}
